@@ -10,4 +10,4 @@ Some extensions and utilities for JMX.
     </dependency>
     ```
 ---  
-Last updated: 2026-12-26T17:38:08.606755667+01:00[Europe/Berlin]
+Last updated: 2026-12-30T20:07:37.703752403+01:00[Europe/Berlin]
